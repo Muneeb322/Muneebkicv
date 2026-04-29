@@ -1801,6 +1801,100 @@ img {
 
 /* --- Tilt effect on cards via GSAP will be done in JS --- */
 
+/* --- PWA Install Banner --- */
+.install-banner {
+  position: fixed;
+  bottom: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 48px);
+  max-width: 520px;
+  z-index: 9998;
+  transition: bottom 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.install-banner.visible {
+  bottom: 96px;
+}
+
+.install-banner-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: rgba(18, 18, 26, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg), 0 0 30px rgba(108, 99, 255, 0.15);
+}
+
+.install-banner-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-1);
+  border-radius: 12px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.install-banner-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.install-banner-text strong {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.install-text {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.install-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+.btn-dismiss {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: var(--transition);
+}
+
+.btn-dismiss:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 480px) {
+  .install-banner {
+    width: calc(100% - 32px);
+  }
+  .install-banner.visible {
+    bottom: 80px;
+  }
+}
+
 /* --- Additional mobile tweaks --- */
 @media (max-width: 480px) {
   .section {

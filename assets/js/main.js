@@ -365,3 +365,47 @@ if ('serviceWorker' in navigator) {
       .catch(err => console.log('SW registration failed:', err));
   });
 }
+
+// --- PWA Install Prompt ---
+let deferredPrompt;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+
+  // Show install banner
+  const banner = document.getElementById('installBanner');
+  if (banner) {
+    banner.classList.add('visible');
+  }
+});
+
+function installPWA() {
+  const banner = document.getElementById('installBanner');
+  if (!deferredPrompt) {
+    if (banner) {
+      banner.querySelector('.install-text').textContent = 'Open this site in Chrome on your phone to install!';
+    }
+    return;
+  }
+
+  deferredPrompt.prompt();
+  deferredPrompt.userChoice.then((choiceResult) => {
+    if (choiceResult.outcome === 'accepted') {
+      console.log('PWA installed');
+    }
+    deferredPrompt = null;
+    if (banner) banner.classList.remove('visible');
+  });
+}
+
+function dismissInstall() {
+  const banner = document.getElementById('installBanner');
+  if (banner) banner.classList.remove('visible');
+}
+
+window.addEventListener('appinstalled', () => {
+  const banner = document.getElementById('installBanner');
+  if (banner) banner.classList.remove('visible');
+  deferredPrompt = null;
+});

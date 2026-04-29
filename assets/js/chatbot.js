@@ -135,12 +135,24 @@ class PortfolioChatbot {
   getResponse(input) {
     const lower = input.toLowerCase();
 
+    let bestMatch = null;
+    let bestScore = 0;
+
     for (const item of this.responses) {
+      let score = 0;
       for (const pattern of item.patterns) {
         if (lower.includes(pattern)) {
-          return item.response;
+          score += pattern.length;
         }
       }
+      if (score > bestScore) {
+        bestScore = score;
+        bestMatch = item;
+      }
+    }
+
+    if (bestMatch) {
+      return bestMatch.response;
     }
 
     return `That's an interesting question! I'm Muneeb's portfolio assistant and I can help with information about his skills, education, projects, experience, and contact details. Try asking about any of these topics!`;
