@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Muneeb Saeed - BS Computer Science Graduate | Full-Stack Developer Portfolio" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png" />
+  <title>Muhammad Muneeb Saeed | Portfolio 2026</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-container">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <span class="loader-text">MUNEEB</span>
+    </div>
+  </div>
+
+  <!-- Particles Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">M<span class="logo-accent">S</span></span>
+      </a>
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-video">
+      <div class="hero-gradient-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+        <span class="badge-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">
+        <span class="hero-greeting">Hello, I'm</span>
+        <span class="hero-name glitch" data-text="Muhammad Muneeb Saeed">Muhammad Muneeb Saeed</span>
+        <span class="hero-role">
+          <span class="typewriter" id="typewriter"></span><span class="typewriter-cursor">|</span>
+        </span>
+      </h1>
+      <p class="hero-description" data-aos="fade-up" data-aos-delay="600">
+        BS Computer Science Graduate crafting digital experiences with code & creativity.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="800">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Let's Talk</span>
+          <i class="fas fa-comments"></i>
+        </a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="1000">
+        <div class="stat-item">
+          <span class="stat-number" data-count="3.61">0</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Skills</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="3">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">&lt;about&gt;</span>
+        <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper" data-aos="fade-right" data-aos-delay="200">
+          <div class="about-image-container">
+            <img src="assets/images/profile.jpg" alt="Muhammad Muneeb Saeed" class="about-image" />
+            <div class="image-border-glow"></div>
+          </div>
+          <div class="floating-card card-1" data-aos="zoom-in" data-aos-delay="600">
+            <i class="fas fa-graduation-cap"></i>
+            <span>BS CS</span>
+          </div>
+          <div class="floating-card card-2" data-aos="zoom-in" data-aos-delay="800">
+            <i class="fas fa-code"></i>
+            <span>Developer</span>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-delay="400">
+          <h3 class="about-subtitle">A passionate <span class="text-gradient">Computer Science</span> graduate</h3>
+          <p class="about-text">
+            Motivated BS Computer Science graduate from MNS University of Agriculture, Multan with a strong CGPA of 3.61/4.00.
+            Skilled in database management (SQL, MongoDB), web development (HTML, CSS, JavaScript), and MS Office expertise.
+            Passionate about building efficient digital solutions and contributing to meaningful projects.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-user"></i></span>
+              <div>
+                <span class="info-label">Name</span>
+                <span class="info-value">Muhammad Muneeb Saeed</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-map-marker-alt"></i></span>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Multan, Pakistan</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-envelope"></i></span>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">saeedmuneeb531@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><i class="fas fa-graduation-cap"></i></span>
+              <div>
+                <span class="info-label">Degree</span>
+                <span class="info-value">BS Computer Science</span>
+              </div>
+            </div>
+          </div>
+          <a href="assets/CV+OF+MS.pdf" download class="btn btn-primary">
+            <span>Download CV</span>
+            <i class="fas fa-download"></i>
+          </a>
+        </div>
+      </div>
+      <div class="section-footer" data-aos="fade-up">
+        <span class="section-tag">&lt;/about&gt;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">&lt;skills&gt;</span>
+        <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-tabs" data-aos="fade-up" data-aos-delay="200">
+        <button class="tab-btn active" data-tab="technical">Technical</button>
+        <button class="tab-btn" data-tab="soft">Soft Skills</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+      </div>
+
+      <div class="skills-content">
+        <!-- Technical Skills -->
+        <div class="tab-panel active" id="technical">
+          <div class="skills-grid">
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="skill-icon-wrap">
+                <i class="fab fa-html5"></i>
+              </div>
+              <h4>HTML5</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+              <div class="skill-icon-wrap">
+                <i class="fab fa-css3-alt"></i>
+              </div>
+              <h4>CSS3</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="skill-icon-wrap">
+                <i class="fab fa-js-square"></i>
+              </div>
+              <h4>JavaScript</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+              <div class="skill-icon-wrap">
+                <i class="fas fa-database"></i>
+              </div>
+              <h4>SQL / MySQL</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="skill-icon-wrap">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <h4>MongoDB</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
+              <div class="skill-icon-wrap">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+              <h4>Data Management</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-percent">88%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="tab-panel" id="soft">
+          <div class="skills-grid">
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="skill-icon-wrap"><i class="fas fa-comments"></i></div>
+              <h4>Communication</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+              <div class="skill-icon-wrap"><i class="fas fa-users"></i></div>
+              <h4>Team Collaboration</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="skill-icon-wrap"><i class="fas fa-clock"></i></div>
+              <h4>Time Management</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+              <div class="skill-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+              <h4>Work Under Pressure</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="skill-icon-wrap"><i class="fas fa-lock"></i></div>
+              <h4>Data Ethics</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
+              <div class="skill-icon-wrap"><i class="fas fa-tasks"></i></div>
+              <h4>Multitasking</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              <span class="skill-percent">82%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="tab-panel" id="tools">
+          <div class="skills-grid">
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="skill-icon-wrap"><i class="fas fa-file-excel"></i></div>
+              <h4>MS Excel</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+              <div class="skill-icon-wrap"><i class="fas fa-file-word"></i></div>
+              <h4>MS Word</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="skill-icon-wrap"><i class="fas fa-file-powerpoint"></i></div>
+              <h4>PowerPoint</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+              <div class="skill-icon-wrap"><i class="fab fa-git-alt"></i></div>
+              <h4>Git & GitHub</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="skill-icon-wrap"><i class="fas fa-terminal"></i></div>
+              <h4>VS Code</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
+              <div class="skill-icon-wrap"><i class="fas fa-folder-open"></i></div>
+              <h4>Documentation</h4>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <span class="skill-percent">90%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer" data-aos="fade-up">
+        <span class="section-tag">&lt;/skills&gt;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">&lt;projects&gt;</span>
+        <h2 class="section-title">My <span class="text-gradient">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-cubes"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="View Project"><i class="fas fa-external-link-alt"></i></a>
+                <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Final Year Project</span>
+            <h3 class="project-title">Marble Management System</h3>
+            <p class="project-desc">
+              A comprehensive system to manage inventory, sales, and customer records. Features analytical reports,
+              transaction monitoring, and improved digital record keeping.
+            </p>
+            <div class="project-tags">
+              <span>SQL</span>
+              <span>JavaScript</span>
+              <span>HTML/CSS</span>
+              <span>Data Management</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Web Development</span>
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-desc">
+              This modern portfolio website built with animations, PWA support, and AI chatbot integration.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>PWA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Data Management</span>
+            <h3 class="project-title">Report Analytics Dashboard</h3>
+            <p class="project-desc">
+              Data-driven reporting and analytics dashboard for managing business records and generating insights.
+            </p>
+            <div class="project-tags">
+              <span>MongoDB</span>
+              <span>JavaScript</span>
+              <span>Charts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer" data-aos="fade-up">
+        <span class="section-tag">&lt;/projects&gt;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Timeline -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">&lt;journey&gt;</span>
+        <h2 class="section-title">My <span class="text-gradient">Journey</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+          <div class="timeline-dot">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 - Present</span>
+            <h3>PSEB Apprenticeship</h3>
+            <h4>Ace Connect, Multan</h4>
+            <p>Gaining hands-on professional experience through the Pakistan Software Export Board apprenticeship program, working on real-world projects and building industry skills.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="300">
+          <div class="timeline-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021 - 2025</span>
+            <h3>BS Computer Science</h3>
+            <h4>MNS University of Agriculture, Multan</h4>
+            <p>Graduated with a CGPA of 3.61/4.00. Developed strong analytical and technical skills in databases, web development, and data management.</p>
+            <div class="timeline-badge">CGPA: 3.61 / 4.00</div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+          <div class="timeline-dot">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 - 2025</span>
+            <h3>Final Year Project</h3>
+            <h4>Marble Management System</h4>
+            <p>Developed a comprehensive inventory management system for marble businesses, featuring sales tracking, customer records management, and analytical reporting.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer" data-aos="fade-up">
+        <span class="section-tag">&lt;/journey&gt;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">&lt;contact&gt;</span>
+        <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+          <h3>Let's work together</h3>
+          <p>Feel free to reach out for collaborations, opportunities, or just a friendly hello!</p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-card-label">Email</span>
+                <a href="mailto:saeedmuneeb531@gmail.com">saeedmuneeb531@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-card-label">Phone</span>
+                <a href="tel:+923047191923">0304-7191923</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-card-label">Location</span>
+                <span>Multan, Pakistan</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/Muneeb322" target="_blank" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:saeedmuneeb531@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+923047191923" class="social-link" title="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-aos="fade-left" data-aos-delay="400">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Your Email</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" required placeholder=" " />
+            <label for="subject">Subject</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+            <span class="form-line"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+      <div class="section-footer" data-aos="fade-up">
+        <span class="section-tag">&lt;/contact&gt;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-text">M<span class="logo-accent">S</span></span>
+        </div>
+        <p class="footer-text">Designed & Built by Muhammad Muneeb Saeed &copy; 2026</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AI Chatbot Widget -->
+  <div class="chatbot-container" id="chatbot">
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open AI Assistant">
+      <i class="fas fa-robot"></i>
+      <span class="chatbot-pulse"></span>
+    </button>
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <div class="chatbot-avatar"><i class="fas fa-robot"></i></div>
+          <div>
+            <h4>Muneeb's AI Assistant</h4>
+            <span class="chatbot-status">Online</span>
+          </div>
+        </div>
+        <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chat-message bot">
+          <div class="message-content">
+            <p>Hi there! I'm Muneeb's AI assistant. Ask me anything about his skills, experience, or projects!</p>
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" id="chatbotInput" placeholder="Ask me anything..." />
+        <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PWA Install Banner -->
+  <div class="install-banner" id="installBanner">
+    <div class="install-banner-content">
+      <div class="install-banner-icon"><i class="fas fa-mobile-alt"></i></div>
+      <div class="install-banner-text">
+        <strong>Install as App</strong>
+        <span class="install-text">Add this portfolio to your home screen for quick access!</span>
+      </div>
+      <div class="install-banner-actions">
+        <button class="btn btn-primary btn-sm" onclick="installPWA()">
+          <i class="fas fa-download"></i> Install
+        </button>
+        <button class="btn-dismiss" onclick="dismissInstall()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/chatbot.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

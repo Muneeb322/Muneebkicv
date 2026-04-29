@@ -1,0 +1,73 @@
+{
+  "name": "Muhammad Muneeb Saeed - Portfolio",
+  "short_name": "Muneeb Portfolio",
+  "description": "Portfolio of Muhammad Muneeb Saeed - BS Computer Science Graduate & Web Developer",
+  "start_url": "/index.html",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#0a0a0f",
+  "theme_color": "#6c63ff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/images/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Portfolio Home - Desktop View"
+    },
+    {
+      "src": "assets/images/screenshot-narrow.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Portfolio Home - Mobile View"
+    }
+  ],
+  "categories": ["portfolio", "personal", "education"],
+  "lang": "en",
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "About Muneeb",
+      "short_name": "About",
+      "url": "/index.html#about",
+      "icons": [{"src": "assets/images/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Contact Muneeb",
+      "short_name": "Contact",
+      "url": "/index.html#contact",
+      "icons": [{"src": "assets/images/icon-192.png", "sizes": "192x192"}]
+    }
+  ]
+}
